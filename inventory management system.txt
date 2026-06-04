@@ -1,0 +1,15 @@
+Inventory Management
+Current Stock
+Reserved Stock
+Available Stock
+Damaged Stock
+Warehouse-wise Inventory
+Stock Movement History
+Low Stock Alerts
+http://localhost:8000/admin/
+
+	
+Database	SQLite — single file: c:\Users\ADMIN\Desktop\IVM\backend\db.sqlite3
+Backup	just copy that one file
+View/edit	http://localhost:8000/admin/ (admin/admin123), or winget install -e --id DBBrowserForSQLite.DBBrowserForSQLite
+The app is live now — open http://localhost:5173, and everything you add saves straight into db.sqlite3. 🎉
